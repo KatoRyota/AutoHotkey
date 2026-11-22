@@ -88,6 +88,7 @@ Space & /:: Send("^+!/")
 ^#s:: ShowEnvironment(env)
 ^#l:: ListHotkeys()
 ^#k:: KeyHistory()
+^#v:: MsgBox(A_AhkVersion)
 ^#e:: ExitApp()
 
 ^+!w:: CloseTab()
