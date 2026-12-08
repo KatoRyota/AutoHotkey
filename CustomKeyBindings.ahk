@@ -85,6 +85,11 @@ Space & ,:: Send("^+!,")
 Space & .:: Send("^+!.")
 Space & /:: Send("^+!/")
 
+Space & Left:: Send("^+!{Left}")
+Space & Right:: Send("^+!{Right}")
+Space & Up:: Send("^+!{Up}")
+Space & Down:: Send("^+!{Down}")
+
 ^#s:: ShowEnvironment(env)
 ^#l:: ListHotkeys()
 ^#k:: KeyHistory()
