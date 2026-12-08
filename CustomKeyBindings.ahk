@@ -35,7 +35,6 @@ Space & =:: Send("^+!=")
 Space & BackSpace:: Send("^+!{BackSpace}")
 
 #HotIf WinActive("ahk_exe brave.exe") || WinActive("ahk_exe firefox.exe") || WinActive("ahk_exe zen.exe")
-Space & Tab:: Send("+!{Tab}")
 Space & q:: Send("+!q")
 Space & w:: Send("+!w")
 Space & e:: Send("+!e")
