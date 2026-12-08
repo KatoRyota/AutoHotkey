@@ -5,6 +5,7 @@
 #Include Translation.ahk
 #Include Utility.ahk
 
+Space & Esc:: Send("^+!{Esc}")
 Space & F1:: Send("^+!{F1}")
 Space & F2:: Send("^+!{F2}")
 Space & F3:: Send("^+!{F3}")
@@ -31,8 +32,10 @@ Space & 9:: Send("^+!9")
 Space & 0:: Send("^+!0")
 Space & -:: Send("^+!-")
 Space & =:: Send("^+!=")
+Space & BackSpace:: Send("^+!{BackSpace}")
 
 #HotIf WinActive("ahk_exe brave.exe") || WinActive("ahk_exe firefox.exe") || WinActive("ahk_exe zen.exe")
+Space & Tab:: Send("+!{Tab}")
 Space & q:: Send("+!q")
 Space & w:: Send("+!w")
 Space & e:: Send("+!e")
@@ -48,6 +51,7 @@ Space & ]:: Send("+!]")
 Space & \:: Send("+!\")
 #HotIf
 
+Space & Tab:: Send("^+!{Tab}")
 Space & q:: Send("^+!q")
 Space & w:: Send("^+!w")
 Space & e:: Send("^+!e")
@@ -73,6 +77,7 @@ Space & k:: Send("^+!k")
 Space & l:: Send("^+!l")
 Space & `;:: Send("^+!;")
 Space & ':: Send("^+!'")
+Space & Enter:: Send("^+!{Enter}")
 
 Space & z:: Send("^+!z")
 Space & x:: Send("^+!x")
